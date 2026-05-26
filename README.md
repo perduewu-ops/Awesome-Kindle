@@ -21,6 +21,10 @@ A collection for awesome reposities that helps with Amazon Kindle or any kindle 
 * [zhihuToKindle](https://github.com/Rockyzsu/zhihuToKindle) - An app to send answers from zhihu.com.
 * [hcc](https://github.com/ystyle/hcc) - An online tool for convert [Hcomic](https://c-upp.com/) detail page's images into MOBI format e-books.
 
+## Kindle Dashboards
+
+* [Kindle Side Card](https://github.com/perduewu-ops/kindle-side-card) - Turn a jailbroken Kindle into a local e-ink side display for PRs, AI status, and ambient workflow state.
+
 ## Website Books (Epubs)
 
 ### Spanish
